@@ -6,4 +6,6 @@
 4. When a vendor page contradicts itself (for example a plan card and an FAQ showing different prices), we list only the part that is consistent and note the rest.
 5. Every listed price is re-read at least once a month. Rows that can no longer be confirmed are removed, not left stale.
 
-No vendor pays to be listed, and listing is not affected by any contact with a vendor.
+6. A vendor can suggest its own tool with a pull request. We read its price page the same way, correct the row where needed, and say in the row who suggested it.
+
+No vendor pays to be listed. Suggesting a tool, or any other contact with us, does not change its price data or its place in the list.

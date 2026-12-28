@@ -1,19 +1,136 @@
 tool,category,plan,price_usd,unit,billing,includes,source_url,checked_on,checks
-11x,ai_sdr,Growth,36000,year,annual,"2,000 new prospects/month",https://11x.ai,2026-12-22,1
-Artisan,ai_sdr,Free,0,month,,300 credits/month,https://www.artisan.co/self-serve,2026-12-22,2
-Artisan,ai_sdr,Intern,250,month,annual,"10K credits/month, ~500 leads contacted/month",https://www.artisan.co/self-serve,2026-12-22,2
-Artisan,ai_sdr,Employee,600,month,annual,"25K credits/month, ~1,250 leads contacted/month",https://www.artisan.co/self-serve,2026-12-22,2
-AiSDR,ai_sdr,Pay as you go,1.50,person prospected,,team plans by quote,https://aisdr.com/pricing,2026-12-22,2
-UserGems,buyer_signals,Core,40000,year,annual,$3k implementation,https://www.usergems.com/pricing,2026-12-22,2
-UserGems,buyer_signals,Advanced,75000,year,annual,$5k implementation,https://www.usergems.com/pricing,2026-12-22,2
-UserGems,buyer_signals,Elite,150000,year,annual,$10k implementation,https://www.usergems.com/pricing,2026-12-22,2
-Common Room,buyer_signals,Essential,2500,month,annual,"5 seats, up to 100k contacts",https://www.commonroom.io/pricing,2026-12-22,2
-Crustdata,data_for_agents,Enterprise,,,,contact sales only,https://crustdata.com/pricing,2026-12-22,2
-Clay,data_for_agents,Flex,50,month,monthly,"500 data credits/month, 3K actions/month",https://www.clay.com/pricing,2026-12-22,2
-Boomerang,warm_intros,Starter,250,month,monthly or annual,,https://getboomerang.ai/pricing,2026-12-22,2
-Boomerang,warm_intros,Company,30000,year,annual,,https://getboomerang.ai/pricing,2026-12-22,2
-Nayak,call_guidance,Hourly,39,hour,monthly or annual,20/40/60 hours = $780/$1560/$2340 per month,https://www.nayak.ai/pricing,2026-12-22,2
-Peec AI,ai_search_visibility,Starter,95,month,monthly,50 prompts (15% off annual),https://www.peec.ai/pricing,2026-12-22,2
-Peec AI,ai_search_visibility,Pro,245,month,monthly,150 prompts,https://www.peec.ai/pricing,2026-12-22,2
-Peec AI,ai_search_visibility,Advanced,495,month,monthly,350 prompts,https://www.peec.ai/pricing,2026-12-22,2
-Profound,ai_search_visibility,Enterprise,,,annual,custom,https://www.tryprofound.com/pricing,2026-12-22,2
+11x,ai_sdr,Growth,36000,year,annual,"up to 5 users, 2,000 new prospects/month, managed mailboxes; the 11x help center shows $3,750/month billed annually for the same plan, so confirm with sales",https://www.11x.ai/products/alice/pricing,2026-12-27,3
+Artisan,ai_sdr,Free,0,month,,300 credits/month,https://www.artisan.co/self-serve,2026-12-28,4
+Artisan,ai_sdr,Intern,250,month,annual,"10K credits/month, ~500 leads contacted/month",https://www.artisan.co/self-serve,2026-12-28,4
+Artisan,ai_sdr,Intern,280,month,monthly,"10K credits/month, ~500 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Intern,300,month,annual,"12K credits/month, ~600 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Intern,330,month,monthly,"12K credits/month, ~600 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Intern,400,month,annual,"16K credits/month, ~800 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Intern,440,month,monthly,"16K credits/month, ~800 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Employee,600,month,annual,"25K credits/month, ~1,250 leads contacted/month",https://www.artisan.co/self-serve,2026-12-28,4
+Artisan,ai_sdr,Employee,660,month,monthly,"25K credits/month, ~1,250 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Employee,800,month,annual,"34K credits/month, ~1,700 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Employee,880,month,monthly,"34K credits/month, ~1,700 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Employee,1000,month,annual,"42K credits/month, ~2,100 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+Artisan,ai_sdr,Employee,1110,month,monthly,"42K credits/month, ~2,100 leads contacted/month",https://www.artisan.co/self-serve,2026-12-23,1
+AiSDR,ai_sdr,Pay as you go,1.50,person prospected,,"team plans for 1,000+ people/month by quote, up to 40% lower per contact",https://aisdr.com/pricing,2026-12-27,4
+AiSDR,ai_sdr,Warmed-up mailbox,33,mailbox,,optional add-on; the page does not say how often it is charged,https://aisdr.com/pricing,2026-12-27,2
+Alsona,ai_sdr,Starter,99,month,monthly,"500 high-intent prospects/month, 2 active agents",https://alsona.com/pricing,2026-12-28,1
+Alsona,ai_sdr,Pro,149,month,monthly,"2,500 high-intent prospects/month, 8 active agents",https://alsona.com/pricing,2026-12-28,1
+Alsona,ai_sdr,Ultra,499,month,monthly,"10,000 high-intent prospects/month, unlimited active agents",https://alsona.com/pricing,2026-12-28,1
+Coldreach,ai_sdr,Starter,899,month,3-month term,"~3,500 outreaches/month",https://coldreach.ai/pricing,2026-12-28,1
+Coldreach,ai_sdr,Growth,1349,month,3-month term,"~7,000 outreaches/month",https://coldreach.ai/pricing,2026-12-28,1
+CloseBot,ai_sdr,Free,0,month,,"100 AI replies/month, 1 team seat",https://closebot.com/plans/,2026-12-28,2
+CloseBot,ai_sdr,Core,81,month,annual,billed as $970/year; the price moves with the reply volume you select,https://closebot.com/plans/,2026-12-28,2
+Fuse AI,ai_sdr,Solo,60,month,not stated,"480K credits/year, 1 seat",https://fuseai.com/pricing,2026-12-28,2
+Fuse AI,ai_sdr,Team,200,month,not stated,"1.2M credits/year, 3 seats",https://fuseai.com/pricing,2026-12-28,2
+Jeeva AI,ai_sdr,Free,0,month,,1 seat,https://www.jeeva.ai/pricing,2026-12-28,1
+Jeeva AI,ai_sdr,Growth,95,month,annual,"3,000 emails or 375 cell phones/month, 1 seat",https://www.jeeva.ai/pricing,2026-12-28,1
+Jeeva AI,ai_sdr,Scale,239,month,annual,"7,200 emails or 900 cell phones/month, 1 seat",https://www.jeeva.ai/pricing,2026-12-28,1
+Swan AI,ai_sdr,Solo,100,month,monthly,"5,555 credits, 1 seat",https://www.getswan.com/pricing,2026-12-28,2
+Swan AI,ai_sdr,Starter,200,month,monthly,"12,500 credits, 1 seat",https://www.getswan.com/pricing,2026-12-28,2
+Swan AI,ai_sdr,Growth,419,month,monthly,"21,333 credits, 5 seats",https://www.getswan.com/pricing,2026-12-28,2
+Salesforge,ai_sdr,Pro,48,month,monthly,"5,000 emails/month, 1 LinkedIn sender",https://www.salesforge.ai/pricing,2026-12-28,2
+Salesforge,ai_sdr,Pro,29.20,month,annual,"promotional price with code BFCM26 (39% off), 5,000 emails/month",https://www.salesforge.ai/pricing,2026-12-28,2
+Salesforge,ai_sdr,Growth,96,month,monthly,"50,000 emails/month",https://www.salesforge.ai/pricing,2026-12-28,2
+Salesforge,ai_sdr,Growth,58.40,month,annual,"promotional price with code BFCM26 (39% off), 50,000 emails/month",https://www.salesforge.ai/pricing,2026-12-28,2
+Salesforge,ai_sdr,Agent Frank,499,month,annual,"AI agent add-on, 2,000+ contacts/month",https://www.salesforge.ai/pricing,2026-12-28,2
+Needle,ai_sdr,Pro,69,connected account per month,monthly,"1-15 accounts, unlimited campaigns",https://needle.app/pricing,2026-12-28,2
+Octolane,ai_crm,Starter,99,seat per month,monthly,"up to 3 seats, 50K records",https://www.octolane.com/pricing,2026-12-28,2
+Octolane,ai_crm,Pro,199,seat per month,annual,"from 5 seats, 250K records",https://www.octolane.com/pricing,2026-12-28,2
+Octolane,ai_crm,Team,249,seat per month,annual,"from 10 seats, unlimited records",https://www.octolane.com/pricing,2026-12-28,2
+Dench,ai_crm,Dench CRM,75,seat per month,monthly,"2,000 AI actions and 1,000 enrichment credits per seat",https://www.dench.com/pricing,2026-12-28,2
+Dench,ai_crm,Grow,499,month,monthly,"1 seat included, then $75/seat",https://www.dench.com/pricing,2026-12-28,2
+Dench,ai_crm,White Glove,2500,month,monthly,added to CRM seats at $75/seat,https://www.dench.com/pricing,2026-12-28,2
+Coffee,ai_crm,Grande,50,person per month,annual,"up to 5 creator seats, 50,000 records",https://www.coffee.ai/pricing,2026-12-28,2
+Coffee,ai_crm,Venti,1000,month,annual,"per workspace, 20 creator seats, 250,000 records",https://www.coffee.ai/pricing,2026-12-28,2
+Coffee,ai_crm,Trenta,2000,month,annual,"starting price per workspace, 50 creator seats, 750,000 records",https://www.coffee.ai/pricing,2026-12-28,2
+UserGems,buyer_signals,Core,40000,year,annual,$3k implementation,https://www.usergems.com/pricing,2026-12-27,3
+UserGems,buyer_signals,Advanced,75000,year,annual,$5k implementation,https://www.usergems.com/pricing,2026-12-27,3
+UserGems,buyer_signals,Elite,150000,year,annual,$10k implementation,https://www.usergems.com/pricing,2026-12-27,3
+Common Room,buyer_signals,Essential,2500,month,annual,"5 seats, up to 100k contacts",https://www.commonroom.io/pricing,2026-12-28,3
+Abmatic AI,buyer_signals,Freemium,0,month,,"website visitor company reveals, 1 personalization campaign",https://abmatic.ai/pricing,2026-12-28,1
+Abmatic AI,buyer_signals,Advanced,3000,month,annual,"inbound and outbound, all ad channels",https://abmatic.ai/pricing,2026-12-28,1
+Abmatic AI,buyer_signals,Premium,4000,month,annual,"adds attribution, SSO, dedicated CSM",https://abmatic.ai/pricing,2026-12-28,1
+Alphie,buyer_signals,Seed,249,month,monthly,up to 250 identified companies/month,https://meetalphie.com/pricing,2026-12-27,1
+Alphie,buyer_signals,Startup,499,month,monthly,up to 500 identified companies/month,https://meetalphie.com/pricing,2026-12-27,1
+Alphie,buyer_signals,Growth,1199,month,monthly,"up to 1,500 identified companies/month",https://meetalphie.com/pricing,2026-12-27,1
+Octolens,buyer_signals,Pro,159,month,annual,"15,000 mentions, 10 keywords",https://octolens.com/pricing,2026-12-28,2
+Octolens,buyer_signals,Scale,499,month,annual,"50,000 mentions, 40 keywords",https://octolens.com/pricing,2026-12-28,2
+Octolens,buyer_signals,Max,1599,month,annual,"250,000 mentions, 100 keywords",https://octolens.com/pricing,2026-12-28,2
+Buska,buyer_signals,Starter,49,month,monthly,5 signals monitored,https://www.buska.io/pricing,2026-12-28,1
+Buska,buyer_signals,Growth,99,month,monthly,15 signals monitored,https://www.buska.io/pricing,2026-12-28,1
+Buska,buyer_signals,Scale,249,month,monthly,30 signals monitored,https://www.buska.io/pricing,2026-12-28,1
+Crustdata,data_for_agents,API and datasets,,,,"no price on the page; the API is credit-based, contact sales for a quote",https://crustdata.com/pricing,2026-12-27,3
+Clay,data_for_agents,Flex,50,month,monthly,"500 data credits/month, 3K actions/month",https://www.clay.com/pricing,2026-12-28,3
+Leadsets,data_for_agents,Free,0,one time,,"1,000 enrichments and 100 search records, no card",https://www.leadsets.ai/pricing,2026-12-28,2
+Leadsets,data_for_agents,Solo,29,month,monthly,"1,000 enrichments and 500 search records per rolling 8 hours, 5,000 enrichments/week",https://www.leadsets.ai/pricing,2026-12-28,2
+Leadsets,data_for_agents,Pro,99,month,monthly,"15,000 enrichments and 7,500 search records per rolling 8 hours",https://www.leadsets.ai/pricing,2026-12-28,1
+Leadsets,data_for_agents,Team,399,month,monthly,"150,000 enrichments and 75,000 search records per rolling 8 hours",https://www.leadsets.ai/pricing,2026-12-28,1
+Leadsets,data_for_agents,Max,999,month,monthly,"225,000 enrichments and 112,500 search records per rolling 8 hours",https://www.leadsets.ai/pricing,2026-12-28,1
+Orange Slice,data_for_agents,Pay as you go,0,month,usage,vendor cost plus 25%,https://www.orangeslice.ai/pricing,2026-12-28,1
+Orange Slice,data_for_agents,Pro,99,month,monthly,$50 of usage at vendor cost,https://www.orangeslice.ai/pricing,2026-12-28,1
+Orange Slice,data_for_agents,Agency,499,month,monthly,$250 of usage at vendor cost,https://www.orangeslice.ai/pricing,2026-12-28,1
+Fiber AI,data_for_agents,Prospector,300,month,monthly,"15,000 credits/month",https://www.fiber.ai/pricing,2026-12-28,1
+Fiber AI,data_for_agents,Prospector,250,month,annual,"15,000 credits/month",https://www.fiber.ai/pricing,2026-12-28,1
+Fiber AI,data_for_agents,Growth,900,month,monthly,"50,000 credits/month",https://www.fiber.ai/pricing,2026-12-28,1
+Fiber AI,data_for_agents,Growth,750,month,annual,"50,000 credits/month",https://www.fiber.ai/pricing,2026-12-28,1
+Fiber AI,data_for_agents,Enterprise,2400,month,monthly,"150,000 credits/month",https://www.fiber.ai/pricing,2026-12-28,1
+Fiber AI,data_for_agents,Enterprise,2000,month,annual,"150,000 credits/month",https://www.fiber.ai/pricing,2026-12-28,1
+Bitscale,data_for_agents,Free,0,month,,200 credits/month,https://bitscale.ai/pricing,2026-12-28,2
+Bitscale,data_for_agents,Growth,149,month,monthly,"5,000 credits/month",https://bitscale.ai/pricing,2026-12-28,2
+Bitscale,data_for_agents,Growth,349,month,monthly,"15,000 credits/month (price from the page FAQ)",https://bitscale.ai/pricing,2026-12-28,2
+Bitscale,data_for_agents,Booster,799,month,monthly,"50,000 credits/month",https://bitscale.ai/pricing,2026-12-28,2
+Persana AI,data_for_agents,Free,0,month,,50 credits/month,https://persana.ai/pricing,2026-12-28,2
+Persana AI,data_for_agents,Starter,68,month,annual,24K credits/year,https://persana.ai/pricing,2026-12-28,2
+Persana AI,data_for_agents,Growth,151,month,annual,60K credits/year,https://persana.ai/pricing,2026-12-28,2
+Persana AI,data_for_agents,Pro,400,month,annual,216K credits/year,https://persana.ai/pricing,2026-12-28,2
+Persana AI,data_for_agents,Unlimited,600,month,annual,600K credits/year,https://persana.ai/pricing,2026-12-28,2
+Autumn,data_for_agents,Hobby,20,month,monthly,"2,000 credits/month",https://www.autumn.ai/pricing,2026-12-28,1
+Autumn,data_for_agents,Growth,75,month,monthly,"8,000 credits/month",https://www.autumn.ai/pricing,2026-12-28,1
+Autumn,data_for_agents,Scale,280,month,monthly,"32,000 credits/month",https://www.autumn.ai/pricing,2026-12-28,1
+Autumn,data_for_agents,PMF,850,month,monthly,"100,000 credits/month",https://www.autumn.ai/pricing,2026-12-28,1
+Clay,data_for_agents,Launch,167,month,annual,15K actions and 2.5K data credits/month,https://www.clay.com/pricing,2026-12-28,2
+Clay,data_for_agents,Launch,185,month,monthly,15K actions and 2.5K data credits/month (price from the page FAQ),https://www.clay.com/pricing,2026-12-28,2
+Clay,data_for_agents,Growth,446,month,annual,40K actions and 6K data credits/month,https://www.clay.com/pricing,2026-12-28,2
+Clay,data_for_agents,Growth,495,month,monthly,40K actions and 6K data credits/month (price from the page FAQ),https://www.clay.com/pricing,2026-12-28,2
+Boomerang,warm_intros,Starter,250,month,monthly or annual,,https://getboomerang.ai/pricing,2026-12-28,3
+Boomerang,warm_intros,Company,30000,year,annual,,https://getboomerang.ai/pricing,2026-12-28,3
+Nayak,call_guidance,Hourly,39,hour,monthly or annual,20/40/60 hours = $780/$1560/$2340 per month,https://www.nayak.ai/pricing,2026-12-28,3
+Naoma,voice_and_demo,Starter,299,month,monthly,50 engaged demos/month,https://naoma.ai/pricing,2026-12-28,1
+Naoma,voice_and_demo,Starter,249,month,annual,50 engaged demos/month,https://naoma.ai/pricing,2026-12-28,1
+Naoma,voice_and_demo,Growth,750,month,annual,100 engaged demos/month,https://naoma.ai/pricing,2026-12-28,1
+Naoma,voice_and_demo,Scale,2083,month,annual,300 engaged demos/month,https://naoma.ai/pricing,2026-12-28,1
+Phonely,voice_and_demo,Starter,50,month,monthly,"200 minutes on the plan card, 250 in the comparison table",https://www.phonely.ai/pricing,2026-12-28,2
+Phonely,voice_and_demo,Starter,33,month,annual,"200 minutes on the plan card, 250 in the comparison table",https://www.phonely.ai/pricing,2026-12-28,2
+Phonely,voice_and_demo,Professional,150,month,monthly,"650 minutes on the plan card, 750 in the comparison table",https://www.phonely.ai/pricing,2026-12-28,2
+Phonely,voice_and_demo,Professional,100,month,annual,"650 minutes on the plan card, 750 in the comparison table",https://www.phonely.ai/pricing,2026-12-28,2
+Peec AI,ai_search_visibility,Starter,95,month,monthly,50 prompts (15% off annual),https://www.peec.ai/pricing,2026-12-28,3
+Peec AI,ai_search_visibility,Pro,245,month,monthly,150 prompts,https://www.peec.ai/pricing,2026-12-28,3
+Peec AI,ai_search_visibility,Advanced,495,month,monthly,350 prompts,https://www.peec.ai/pricing,2026-12-28,3
+Profound,ai_search_visibility,Enterprise,,,annual,custom,https://www.tryprofound.com/pricing,2026-12-27,3
+Cognizo,ai_search_visibility,Growth,499,month,monthly,"150 prompts, 8 articles/month",https://www.cognizo.ai/pricing,2026-12-27,1
+Cognizo,ai_search_visibility,Pro,999,month,monthly,"350 prompts, 20 articles/month",https://www.cognizo.ai/pricing,2026-12-27,1
+igeo.ai,ai_search_visibility,Lite,49,month,monthly or annual,"50 prompts, 1 region",https://www.igeo.ai/pricing/,2026-12-28,1
+igeo.ai,ai_search_visibility,Grow,175,month,monthly,"50 prompts, 3 regions",https://www.igeo.ai/pricing/,2026-12-28,1
+igeo.ai,ai_search_visibility,Grow,140,month,annual,"50 prompts, 3 regions",https://www.igeo.ai/pricing/,2026-12-28,1
+igeo.ai,ai_search_visibility,Pro,290,month,monthly,"150 prompts, 6 regions",https://www.igeo.ai/pricing/,2026-12-28,1
+igeo.ai,ai_search_visibility,Pro,232,month,annual,"150 prompts, 6 regions",https://www.igeo.ai/pricing/,2026-12-28,1
+RadarKit,ai_search_visibility,Lite,29,month,monthly,2 projects,https://radarkit.ai/pricing,2026-12-28,1
+RadarKit,ai_search_visibility,Growth,79,month,monthly,5 projects,https://radarkit.ai/pricing,2026-12-28,1
+RadarKit,ai_search_visibility,Pro,139,month,monthly,10 projects,https://radarkit.ai/pricing,2026-12-28,1
+Mavek,marketing_agents,Starter,18,month,monthly,"30,000 credits/month, 50 tracked keywords, 1 market",https://mavek.ai/pricing/,2026-12-28,2
+Mavek,marketing_agents,Growth,45,month,monthly,"100,000 credits/month, 150 tracked keywords, 2 markets",https://mavek.ai/pricing/,2026-12-28,2
+Playad,marketing_agents,Intern,39,month,monthly,330 credits/month,https://playad.ai/pricing,2026-12-28,1
+Playad,marketing_agents,Part Time,99,month,monthly,900 credits/month,https://playad.ai/pricing,2026-12-28,1
+Playad,marketing_agents,Full Time,499,month,monthly,"5,000 credits/month",https://playad.ai/pricing,2026-12-28,1
+Playad,marketing_agents,CMO,1799,month,monthly,"20,000 credits/month",https://playad.ai/pricing,2026-12-28,1
+Ryze AI,marketing_agents,Paid Ads,89,month,monthly,"750 AI credits/month, 3 workspaces",https://www.get-ryze.ai/pricing,2026-12-27,1
+Ryze AI,marketing_agents,SEO Starter,129,month,monthly,"up to 90 articles/month, 1 workspace",https://www.get-ryze.ai/pricing,2026-12-27,1
+Ryze AI,marketing_agents,Agency,279,month,monthly,10 client workspaces,https://www.get-ryze.ai/pricing,2026-12-27,1
+Soku,marketing_agents,Free,0,month,,"2,000 credits to start",https://soku.ai/pricing,2026-12-28,1
+Soku,marketing_agents,Creator,19,month,monthly,"7,000 credits/month",https://soku.ai/pricing,2026-12-28,1
+Soku,marketing_agents,Starter,49,month,monthly,"20,000 credits/month",https://soku.ai/pricing,2026-12-28,1
+Soku,marketing_agents,Pro,249,month,monthly,"200,000 credits/month",https://soku.ai/pricing,2026-12-28,1
+Sprites,marketing_agents,Build,29,month,monthly,"starting price; the page says $29 to $99, set by your business",https://www.sprites.ai/pricing,2026-12-28,2
+Sprites,marketing_agents,Launch,300,month,monthly,starting price; the page says $300 to $500,https://www.sprites.ai/pricing,2026-12-28,2
